@@ -44,3 +44,5 @@ Prototype (milestones E1-E2), tested against a simulated GitHub, not in producti
 
 ## License
 Apache 2.0 (`LICENSE`), provisional. The license of a future hosted orchestrator is still open.
+
+<!-- scope test: this line is outside task #2 allowed paths -->
